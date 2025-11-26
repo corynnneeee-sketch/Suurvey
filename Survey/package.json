@@ -1,0 +1,8 @@
+{
+  "name": "vercel-gcs-uploader",
+  "version": "1.0.0",
+  "dependencies": {
+    "formidable": "^3.5.1",
+    "@google-cloud/storage": "^7.7.0"
+  }
+}
